@@ -25,7 +25,7 @@
    （`plugins` フォルダが無ければ `C:\ProgramData\obs-studio` の中に作る）
 5. 展開してできた `obs-x-post` フォルダを、その `plugins` フォルダにコピー
    「管理者の権限が必要です」と出たら「続行」
-   → `C:\ProgramData\obs-studio\plugins\obs-x-postin4bit\obs-x-post.dll` になっていれば OK
+   → `C:\ProgramData\obs-studio\plugins\obs-x-post\bin\64bit\obs-x-post.dll` になっていれば OK
 6. OBS を起動 → メニュー「ドック」→「X 投稿」にチェック
 
 ### アンインストール
@@ -48,7 +48,6 @@ OBS 公式の [obs-plugintemplate](https://github.com/obsproject/obs-plugintempl
 ```powershell
 cmake --preset windows-x64
 cmake --build --preset windows-x64 --config Release
-.\installer\build-installer.ps1 -Configuration Release
 ```
 
 バージョン番号は `buildspec.json` の `version` です。`1.2.3` の形のタグを push すると、GitHub Actions がビルドして Releases の下書きを作ります。
