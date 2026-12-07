@@ -17,27 +17,19 @@
 - OBS Studio 31 以降（32.2.2 で確認）
 
 ## インストール
-[Releases](../../releases) から最新版をダウンロードします。
-
-### かんたん（セットアップ）
-1. `obs-x-post-<バージョン>-windows-x64-setup.exe` をダウンロードしてダブルクリック
-2. 「Windows によって PC が保護されました」と出たら「詳細情報」→「実行」
-   （電子署名が無いため出ます）
-3. 管理者の許可は「はい」→「OBS に X 投稿パネルを導入します」で「OK」
-4. OBS を起動 → 「X 投稿」パネルが出ます（出ない時はメニュー「ドック」→「X 投稿」）
-
-もう一度実行すると「上書きして入れ直す」か「アンインストール」を選べます。
-Windows の「設定 → アプリ」からもアンインストールできます。
-
-### 手動（「スマート アプリ コントロール」でセットアップが止められた時）
 1. OBS を閉じる
-2. `obs-x-post-<バージョン>-windows-x64.zip` をダウンロード
-3. ZIP を右クリック →「プロパティ」→「許可する」にチェック →「OK」してから展開
-4. 中の `obs-x-post` フォルダを `C:\ProgramData\obs-studio\plugins\` にコピー
-   （`plugins` フォルダが無ければ作る。`…\plugins\obs-x-post\bin\64bit\obs-x-post.dll` になれば OK）
-5. OBS を起動 → メニュー「ドック」→「X 投稿」
+2. [Releases](../../releases) から最新の `obs-x-post-<バージョン>-windows-x64.zip` をダウンロード
+3. ZIP を右クリック →「プロパティ」→ 下の「許可する」にチェック →「OK」してから展開
+   （ネットから来たファイルの印を外すため）
+4. エクスプローラーのアドレス欄に `C:\ProgramData\obs-studio\plugins` と入れて Enter
+   （`plugins` フォルダが無ければ `C:\ProgramData\obs-studio` の中に作る）
+5. 展開してできた `obs-x-post` フォルダを、その `plugins` フォルダにコピー
+   「管理者の権限が必要です」と出たら「続行」
+   → `C:\ProgramData\obs-studio\plugins\obs-x-postin4bit\obs-x-post.dll` になっていれば OK
+6. OBS を起動 → メニュー「ドック」→「X 投稿」にチェック
 
-アンインストールは `C:\ProgramData\obs-studio\plugins\obs-x-post` を消すだけです。
+### アンインストール
+OBS を閉じて `C:\ProgramData\obs-studio\plugins\obs-x-post` フォルダを消すだけです。
 
 ## 使い方
 1. パネルに入力

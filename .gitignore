@@ -6,7 +6,6 @@
 !/build-aux
 !/cmake
 !/data
-!/installer
 !/src
 !.clang-format
 !.gersemirc
@@ -16,9 +15,6 @@
 !CMakePresets.json
 !LICENSE
 !README.md
-
-# Installer build output
-/installer/build/
 
 # Exclude lock files
 *.lock.json
